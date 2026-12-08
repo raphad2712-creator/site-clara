@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#180e17">
+<title>Pagamento · Meu Conteúdo</title>
+<link rel="stylesheet" href="estilo.css">
+<script defer src="catalogo.js"></script>
+<script defer src="pagamento.js"></script>
+</head>
+<body>
+<header class="header wrap">
+  <a class="brand" href="./">Meu<span>Conteúdo</span><b aria-hidden="true">✦</b></a>
+  <nav aria-label="Navegação principal"><a href="./#colecoes">Voltar às coleções</a></nav>
+</header>
+<main class="payment wrap">
+  <h1>Pagamento</h1>
+  <section class="product featured order" aria-labelledby="pack-nome" hidden>
+    <h2 id="pack-nome"></h2>
+    <ul class="benefits"></ul>
+    <div class="order-total"><span>Total</span><strong id="pack-total"></strong></div>
+    <p class="payment-status">O pagamento deste pack ainda não está disponível.</p>
+    <a class="cta" id="ir-para-checkout" hidden>Continuar para o pagamento</a>
+  </section>
+  <p id="pack-ausente" hidden>Escolha um pack na <a href="./#colecoes">página de coleções</a> para ver o pagamento.</p>
+  <noscript>Ative o JavaScript para carregar o resumo da compra.</noscript>
+</main>
+</body>
+</html>

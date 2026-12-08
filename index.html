@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Conheça minhas prévias e explore minhas coleções de conteúdo exclusivo.">
+<meta name="theme-color" content="#180e17">
+<title>Meu Conteúdo · Coleções exclusivas</title>
+<link rel="stylesheet" href="estilo.css">
+<script defer src="catalogo.js"></script>
+<script defer src="colecoes.js"></script>
+</head>
+<body id="inicio">
+<header class="header wrap">
+  <a class="brand" href="#inicio">Meu<span>Conteúdo</span><b aria-hidden="true">✦</b></a>
+  <nav aria-label="Navegação principal">
+    <a href="#previas">Prévias</a>
+    <a href="#colecoes">Coleções</a>
+  </nav>
+  <span class="adult" aria-label="Para maiores de 18 anos">18+</span>
+</header>
+<main>
+  <section class="hero wrap" aria-labelledby="titulo">
+    <div class="hero-copy">
+      <p class="eyebrow">Conteúdo exclusivo</p>
+      <h1 id="titulo">Venha me<br>conhecer <em>melhor.</em></h1>
+      <p class="intro">Você não vai se arrepender. 😏<br>Deixei algumas prévias aqui pra te dar um gostinho. Se bater a curiosidade, vem descobrir o resto. 💋</p>
+      <a class="cta" href="#colecoes">Ver minhas coleções <span aria-hidden="true">🔥</span></a>
+    </div>
+    <figure class="cover">
+      <div class="photo-frame"><img src="fotos/capa.webp" alt="Prévia do ensaio com look verde" width="1200" height="1600" fetchpriority="high"></div>
+    </figure>
+  </section>
+  <section class="gallery-section" id="previas" aria-labelledby="titulo-previas">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="titulo-previas">Um gostinho <em>do que vem por aí.</em></h2>
+        <p>Toque numa foto para ampliar.</p>
+      </div>
+      <div class="gallery">
+        <a class="photo-frame" href="fotos/espelho.webp"><img src="fotos/espelho.webp" alt="Prévia do ensaio no espelho" width="1200" height="1600" loading="lazy"></a>
+        <a class="photo-frame" href="fotos/vermelho.webp"><img src="fotos/vermelho.webp" alt="Prévia do ensaio com look vermelho" width="1200" height="1600" loading="lazy"></a>
+        <a class="photo-frame" href="fotos/estampado.webp"><img src="fotos/estampado.webp" alt="Prévia do ensaio com look estampado" width="1200" height="1600" loading="lazy"></a>
+        <a class="photo-frame" href="fotos/azul.webp"><img src="fotos/azul.webp" alt="Prévia do ensaio com look azul" width="1200" height="1600" loading="lazy"></a>
+      </div>
+    </div>
+  </section>
+  <section class="shop wrap" id="colecoes" aria-labelledby="titulo-colecoes">
+    <div class="section-head"><h2 id="titulo-colecoes">Minhas <em>coleções.</em></h2></div>
+    <div class="products">
+      <article class="product" data-product="essencial">
+        <h3>Pack Essencial</h3>
+        <p class="price" hidden></p>
+        <ul class="benefits"></ul>
+        <a class="cta buy" href="pagamento.html?pack=essencial">Comprar Pack Essencial</a>
+      </article>
+      <article class="product" data-product="premium">
+        <h3>Pack Premium</h3>
+        <p class="price" hidden></p>
+        <ul class="benefits"></ul>
+        <a class="cta buy" href="pagamento.html?pack=premium">Comprar Pack Premium</a>
+      </article>
+      <article class="product featured" data-product="vip">
+        <h3>Pack VIP</h3>
+        <p class="price" hidden></p>
+        <ul class="benefits"></ul>
+        <a class="cta buy" href="pagamento.html?pack=vip">Comprar Pack VIP</a>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="footer wrap">
+  <a class="brand" href="#inicio">Meu<span>Conteúdo</span><b aria-hidden="true">✦</b></a>
+  <p>Conteúdo para maiores de 18 anos.</p>
+</footer>
+<dialog class="lightbox" aria-label="Prévia ampliada">
+  <form method="dialog"><button class="close" aria-label="Fechar prévia">×</button></form>
+  <div class="photo-frame"><img alt=""></div>
+</dialog>
+</body>
+</html>
